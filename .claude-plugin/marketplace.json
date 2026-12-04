@@ -1,0 +1,14 @@
+{
+  "name": "ma3-pro-plugins-staging",
+  "description": "Staging test of MA3 Vibe downloads from R2. Not for testers.",
+  "owner": { "name": "MA3-Pro-Plugins", "url": "https://shop.ma3-pro-plugins.com" },
+  "plugins": [
+    {
+      "name": "ma3-vibe",
+      "displayName": "MA3 Vibe (staging test)",
+      "source": { "source": "url", "url": "https://claude-buyer-country-ma3-pro-plugins-website.ma3-pro-plugins-website.workers.dev/agent-plugins/staging-test/claude/0.2.2/mac-apple-silicon.git" },
+      "version": "0.2.2",
+      "description": "Staging test of MA3 Vibe served as a Git repo from R2."
+    }
+  ]
+}
